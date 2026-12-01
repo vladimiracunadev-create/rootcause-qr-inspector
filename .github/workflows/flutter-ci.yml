@@ -31,7 +31,7 @@ jobs:
         # Flutter, Gradle, AGP y Kotlin. Cuando el runner pasó a un JDK 25,
         # AGP 8.11.1 falló con un mensaje que era solo la versión: `25.0.5`.
         # Java 21 es el LTS con el que esta combinación está probada.
-        uses: actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78 # v6.2.0
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '21'
@@ -98,7 +98,7 @@ jobs:
         # Flutter, Gradle, AGP y Kotlin. Cuando el runner pasó a un JDK 25,
         # AGP 8.11.1 falló con un mensaje que era solo la versión: `25.0.5`.
         # Java 21 es el LTS con el que esta combinación está probada.
-        uses: actions/setup-java@77dd5b2ce225ea11469928ac317850245a74ae78 # v6.2.0
+        uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '21'
